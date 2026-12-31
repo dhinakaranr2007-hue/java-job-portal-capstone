@@ -1,0 +1,12 @@
+com\capstone\jobportal\repository\ApplicationRepository.class
+com\capstone\jobportal\controller\ApplicationController.class
+com\capstone\jobportal\model\Job.class
+com\capstone\jobportal\model\JobApplication.class
+com\capstone\jobportal\controller\CandidateController.class
+com\capstone\jobportal\controller\JobController.class
+com\capstone\jobportal\exception\GlobalExceptionHandler.class
+com\capstone\jobportal\model\Candidate.class
+com\capstone\jobportal\exception\ResourceNotFoundException.class
+com\capstone\jobportal\repository\JobRepository.class
+com\capstone\jobportal\repository\CandidateRepository.class
+com\capstone\jobportal\JobPortalApplication.class
